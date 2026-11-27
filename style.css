@@ -1,0 +1,46 @@
+/*
+VOICE: oyunun kendi gecesi; sakin, karanlık, okunaklı. Yasal metinler için sade ve ferah.
+IDEA: oyunun ana menüsü gibi: koyu uzay zemini, neon vurgular, Exo 2.
+PICTURE: oyun sayfasında büyük simge ve logo; yasal sayfalarda sadece okunaklı metin.
+COLOUR and TYPE: uzay laciverti zemin, camgöbeği bağlantılar, pembe vurgu; Exo 2 başlık + gövde.
+LAYOUT: tek sütun, en fazla 760px metin genişliği, üstte dil bağlantıları.
+*/
+:root{color-scheme:dark;--bg:#05050f;--panel:#0b0b1e;--line:#1f1f3d;--ink:#e3f6ff;--dim:#9fb0c8;--cyan:#59e6ff;--pink:#ff4dbf;--violet:#9e73ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:radial-gradient(70% 40% at 20% 0%,#ff4dbf14,transparent 70%),radial-gradient(60% 40% at 90% 30%,#59e6ff10,transparent 70%),var(--bg);color:var(--ink);font:17px/1.65 "Exo 2",system-ui,-apple-system,sans-serif;overflow-x:clip;min-height:100vh}
+a{color:var(--cyan)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 64px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:36px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-weight:800;font-size:20px}
+.brand img{width:44px;height:44px;border-radius:11px}
+.langs{display:flex;gap:8px}
+.langs a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);font-weight:700;background:var(--panel)}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.08;margin:0 0 8px;font-weight:800;text-wrap:balance}
+h2{font-size:24px;line-height:1.2;margin:40px 0 10px;font-weight:800}
+h3{font-size:19px;margin:26px 0 6px;font-weight:700}
+p,li{color:var(--dim)}
+strong{color:var(--ink)}
+.meta{color:var(--dim);font-size:15px;margin:0 0 28px}
+.summary{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:20px 0}
+.summary li{margin:6px 0}
+.lang-block+.lang-block{margin-top:64px;padding-top:40px;border-top:1px solid var(--line)}
+.mail{font-weight:800;color:var(--pink);overflow-wrap:anywhere}
+footer{margin-top:64px;color:var(--dim);font-size:14px;display:flex;gap:18px;flex-wrap:wrap}
+footer a{color:var(--dim)}
+/* Oyun sayfası */
+.hero{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:18px;margin:10px 0 30px}
+.hero img{width:min(220px,55vw);border-radius:22.4%;box-shadow:0 24px 60px #000c,0 0 60px #59e6ff22}
+.logo{font-weight:800;font-size:clamp(44px,11vw,72px);letter-spacing:3px;line-height:1;margin:0}
+.logo .w{color:#d9f7ff;text-shadow:0 0 18px #bff4ff55}
+.logo .g{background:linear-gradient(90deg,var(--cyan),var(--pink) 55%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{font-size:20px;color:var(--ink);margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:26px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.card h3{margin:0 0 4px;font-size:17px}
+.card p{margin:0;font-size:15px}
+.links{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:24px 0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:14px;border:1.5px solid #59e6ff99;color:var(--ink);text-decoration:none;font-weight:700;background:#0b1022}
+.btn.primary{background:var(--cyan);color:#041018;border-color:var(--cyan)}
+@media(prefers-reduced-motion:no-preference){.btn,.langs a{transition:transform .15s}.btn:hover,.langs a:hover{transform:translateY(-1px)}}
